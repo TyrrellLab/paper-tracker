@@ -5,7 +5,7 @@
 
   const API = window.PAPER_TRACKER_API;
   const TOPICS = ['Aging', 'Atherosclerosis', 'Vascular Biology', 'Cardiac', 'Brain', 'Liver',
-                  'Mitochondria', 'Immunology', 'Methods'];
+                  'Mitochondria', 'Immunology', 'Methods', 'GZMK'];
   const MODELS = ['Human', 'Mouse'];
   const PAGE = 50;
   const store = {

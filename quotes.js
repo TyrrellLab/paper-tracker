@@ -7,6 +7,9 @@
     ['The first principle is that you must not fool yourself, and you are the easiest person to fool.', 'Richard Feynman, 1974'],
     ['In the fields of observation, chance favors only the prepared mind.', 'Louis Pasteur, 1854'],
     ['Omnis cellula e cellula. (Every cell from a cell.)', 'Rudolf Virchow, 1855'],
+    ["I have not failed. I've just found 10,000 ways that won't work.", 'Thomas Edison'],
+    ['The best scientists and explorers have the attributes of kids! They ask question and have a sense of wonder.', 'Sylvia Earle'],
+    ['Every kid starts out as a natural-born scientist, and then we beat it out of them. A few trickle through the system with their wonder and enthusiasm for science intact.', 'Carl Sagan'],
   ];
   const el = document.getElementById('quote');
   if (!el) return;
