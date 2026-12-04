@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#f3efe4"/>
+  <!-- double lines (╗ ╚══ ╔══╝ ║ ╚═╝): a wide dark stroke with a thin paper-colored stroke down the middle -->
+  <path d="M25.13 3.50 L26.43 3.50 L26.43 8.50 L18.61 8.50 L18.61 28.50 L13.39 28.50 L13.39 26.00 M5.57 6.00 L5.57 8.50 L12.09 8.50" fill="none" stroke="#111111" stroke-width="1.43" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <path d="M25.13 3.50 L26.43 3.50 L26.43 8.50 L18.61 8.50 L18.61 28.50 L13.39 28.50 L13.39 26.00 M5.57 6.00 L5.57 8.50 L12.09 8.50" fill="none" stroke="#f3efe4" stroke-width="0.52" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <!-- solid blocks (█) -->
+  <rect x="4.26" y="1.00" width="20.87" height="5.00" fill="#111111"/>
+  <rect x="12.09" y="5.95" width="5.22" height="20.05" fill="#111111"/>
+</svg>
